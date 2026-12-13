@@ -13,7 +13,7 @@ The game consists of **4 distinct levels**, where each stage builds upon the mec
 * **Mechanics:** Features classic rectangular block obstacles positioned along the track.
 * **Rules:** Colliding with any rectangular obstacle triggers a game over and restarts the level.
 
-![Level 1 Gameplay](level1.png)
+<img width="447" height="302" alt="level 1" src="https://github.com/user-attachments/assets/6756855b-0473-48a7-8cc7-76c177350b2f" />
 
 ---
 
@@ -21,7 +21,8 @@ The game consists of **4 distinct levels**, where each stage builds upon the mec
 * **Mechanics:** Introduces large spheres rolling toward the player alongside the existing rectangular blocks.
 * **Rules:** The spheres act as dynamic physical distractors/pushers—touching them does **not** cause a game over; only colliding with the rectangular obstacles restarts the run.
 
-![Level 2 Gameplay](level2.png)
+<img width="454" height="294" alt="level 2" src="https://github.com/user-attachments/assets/d1659fa5-288a-455b-906d-fe331cc02d08" />
+
 
 ---
 
@@ -29,7 +30,7 @@ The game consists of **4 distinct levels**, where each stage builds upon the mec
 * **Mechanics:** Combines all previous hazards with dynamic obstacles dropping from above onto the track.
 * **Rules:** Both the rectangular blocks and the falling overhead obstacles are lethal upon contact.
 
-![Level 3 Gameplay](level3.png)
+<img width="451" height="294" alt="level 3" src="https://github.com/user-attachments/assets/a04853b2-3dca-4e75-8c0e-46c99a73bb45" />
 
 ---
 
@@ -37,7 +38,8 @@ The game consists of **4 distinct levels**, where each stage builds upon the mec
 * **Mechanics:** Adds low-profile ground obstacles directly onto the path in addition to all hazards from earlier levels.
 * **Rules:** Touching the ground obstacles—along with the rectangular and falling obstacles—causes an immediate restart, requiring precise timing and spatial awareness.
 
-![Level 4 Gameplay](level4.png)
+
+<img width="450" height="295" alt="level 4" src="https://github.com/user-attachments/assets/a9bcd81c-5e39-4f14-a3bb-f4cc35760d8e" />
 
 ---
 
